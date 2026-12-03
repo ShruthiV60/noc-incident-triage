@@ -1,0 +1,22 @@
+{
+  "events": [
+    {
+      "device": "edge-01",
+      "alarm": "link-down",
+      "severity": "critical",
+      "service_impact": true
+    },
+    {
+      "device": "edge-01",
+      "alarm": "link-down",
+      "severity": "major",
+      "service_impact": true
+    },
+    {
+      "device": "switch-02",
+      "alarm": "temperature",
+      "severity": "minor",
+      "service_impact": false
+    }
+  ]
+}

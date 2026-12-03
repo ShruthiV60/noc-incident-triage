@@ -1,0 +1,16 @@
+[
+  {
+    "device": "edge-01",
+    "alarm": "link-down",
+    "count": 2,
+    "priority": "P1",
+    "next_step": "Check service reachability and escalate"
+  },
+  {
+    "device": "switch-02",
+    "alarm": "temperature",
+    "count": 1,
+    "priority": "P3",
+    "next_step": "Review telemetry and ticket history"
+  }
+]
